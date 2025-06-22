@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working on Brainwave Data Co.,LTD as a mobile developer and I am also 3 rd year computer science student in University Of Computer Studied Pyay and tech enthusiast.
+I'm currently working on Brainwave Data Co.,LTD as a flutter developer and tech enthusiast.
 
 
 # 💻 Tech Stack:
